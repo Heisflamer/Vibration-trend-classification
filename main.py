@@ -117,7 +117,7 @@ def classify(t, v):
 
 def main():
     inp = os.environ.get("MAKEFUN_INPUT_DIR", "/input")
-    out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    out = os.environ.get("MAKEFUN_OUTPUT_DIR", "output")
     os.makedirs(out, exist_ok=True)
     for fn in os.listdir(inp):
         if not fn.endswith(".in"): continue
